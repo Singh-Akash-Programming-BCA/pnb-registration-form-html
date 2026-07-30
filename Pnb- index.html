@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punjab National Bank - Account Opening Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <img src="https://iconlogovector.com/uploads/images/2024/05/lg-66519d92a88b2-PNB-punjab-national.webp" alt="PNB Logo" class="logo">
+
+    <h1>Punjab National Bank</h1>
+    <h3>Account Opening Form</h3>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter Full Name">
+
+            <label>Father's Name</label>
+            <input type="text" placeholder="Enter Father's Name">
+
+            <label>Date of Birth</label>
+            <input type="date">
+
+            <label>Gender</label>
+            <div class="radio">
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+                <input type="radio" name="gender"> Other
+            </div>
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="Enter Mobile Number">
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter Email">
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Address Details</legend>
+
+            <label>Address</label>
+            <textarea rows="3"></textarea>
+
+            <label>City</label>
+            <input type="text">
+
+            <label>State</label>
+            <input type="text">
+
+            <label>PIN Code</label>
+            <input type="number">
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Account Details</legend>
+
+            <label>Account Type</label>
+
+            <select>
+                <option>Savings Account</option>
+                <option>Current Account</option>
+                <option>Fixed Deposit</option>
+            </select>
+
+            <label>Aadhaar Number</label>
+            <input type="text">
+
+            <label>PAN Number</label>
+            <input type="text">
+
+            <label>Occupation</label>
+
+            <select>
+                <option>Student</option>
+                <option>Private Employee</option>
+                <option>Government Employee</option>
+                <option>Business</option>
+            </select>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Nominee Details</legend>
+
+            <label>Nominee Name</label>
+            <input type="text">
+
+            <label>Relationship</label>
+            <input type="text">
+
+        </fieldset>
+
+        <label class="check">
+            <input type="checkbox">
+            I hereby declare that all the information provided above is true and correct.
+        </label>
+
+        <div class="buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
